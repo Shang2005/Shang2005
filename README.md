@@ -1,6 +1,8 @@
-![Shang2005 · Causal Discovery & HarmonyOS](./banner.png)
+![Shang2005 · Reinforcement Learning, Causal Discovery & HarmonyOS](./banner.png)
 
-你好，我是 **Shang2005**。我研究短时间序列中的因果关系，也用 Python 做鸿蒙开发工具，帮开发者在运行应用前发现路由和权限配置问题。
+你好，我是 **Shang2005**。我的主要研究方向是**强化学习（Reinforcement Learning）**，也关注短时间序列中的因果发现。
+
+研究之外，我用 Python 开发鸿蒙工具，帮开发者在运行应用前发现路由和权限配置问题。
 
 ## 精选项目
 
